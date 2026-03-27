@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Tennis.Application/Tennis.Application.csproj" />
+  <Project Path="Tennis.Tests/Tennis.Tests.csproj" />
+</Solution>

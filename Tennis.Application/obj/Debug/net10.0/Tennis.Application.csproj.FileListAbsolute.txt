@@ -1,0 +1,11 @@
+C:\Users\sylvain.pillay\source\repos\TennisRefactoringKata\Tennis.Application\bin\Debug\net10.0\Tennis.Application.deps.json
+C:\Users\sylvain.pillay\source\repos\TennisRefactoringKata\Tennis.Application\bin\Debug\net10.0\Tennis.Application.dll
+C:\Users\sylvain.pillay\source\repos\TennisRefactoringKata\Tennis.Application\bin\Debug\net10.0\Tennis.Application.pdb
+C:\Users\sylvain.pillay\source\repos\TennisRefactoringKata\Tennis.Application\obj\Debug\net10.0\Tennis.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sylvain.pillay\source\repos\TennisRefactoringKata\Tennis.Application\obj\Debug\net10.0\Tennis.Application.AssemblyInfoInputs.cache
+C:\Users\sylvain.pillay\source\repos\TennisRefactoringKata\Tennis.Application\obj\Debug\net10.0\Tennis.Application.AssemblyInfo.cs
+C:\Users\sylvain.pillay\source\repos\TennisRefactoringKata\Tennis.Application\obj\Debug\net10.0\Tennis.Application.csproj.CoreCompileInputs.cache
+C:\Users\sylvain.pillay\source\repos\TennisRefactoringKata\Tennis.Application\obj\Debug\net10.0\Tennis.Application.dll
+C:\Users\sylvain.pillay\source\repos\TennisRefactoringKata\Tennis.Application\obj\Debug\net10.0\refint\Tennis.Application.dll
+C:\Users\sylvain.pillay\source\repos\TennisRefactoringKata\Tennis.Application\obj\Debug\net10.0\Tennis.Application.pdb
+C:\Users\sylvain.pillay\source\repos\TennisRefactoringKata\Tennis.Application\obj\Debug\net10.0\ref\Tennis.Application.dll
